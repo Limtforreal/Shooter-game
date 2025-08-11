@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>لمّونه Shooter — 3D Browser FPS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="ui">
+    <div><strong>لمّونه Shooter</strong></div>
+    <div style="margin-top:8px">
+      FOV: <span id="fovVal">90</span>
+      <input id="fov" type="range" min="90" max="120" value="90" step="1" />
+    </div>
+    <div style="margin-top:8px">
+      FPS target: <span id="fpsTarget">120</span> — <span id="fpsNow">--</span> actual
+    </div>
+    <div style="margin-top:8px">
+      Enemies: <span id="enCount">0</span>
+    </div>
+    <div style="margin-top:8px">
+      Score: <span id="score">0</span>
+    </div>
+  </div>
+
+  <div id="crosshair"></div>
+
+  <div id="instructions">
+    Click to lock pointer & play. WASD move — Mouse aim — Left click shoot.
+  </div>
+
+  <canvas id="glcanvas"></canvas>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
